@@ -13,7 +13,7 @@ const education_items = [
         program: "Double Major in Computer Science and Political Science",
         degree: "Bachelor of Arts and Sciences",
         description: "At McGill University, I completed two majors. One in Computer Science and one in Political Science. I learned an incredible amount of skills that perfectly suited me for video game development and design.",
-        current: true,
+        current: false,
     },
     {
         period: "2018-2020",

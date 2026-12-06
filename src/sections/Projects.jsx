@@ -4,6 +4,13 @@ export const Projects = () => {
 
     const projects = [
         {
+            title: "...I had to solve the murder.",
+            description: "Insert description here",
+            image: "",
+            tags: ["Unity", "C#", "3D", "Game Design, UI Design"],
+            link: ""
+        },
+        {
             title: "Mendacity",
             description: "A Unity 3D prototype. A grotesque horror game. You must keep the creature alive or risk endangering the whole world.",
             image: "/mendacity/mainmenu.png",
@@ -18,20 +25,6 @@ export const Projects = () => {
             link: "https://github.com/darcyMaz/Gigis_Gone_Missing..._Again"
         },
         {
-            title: "RoboHacks 2023",
-            description: "Organized a robotics hackathon with over 150 participants as a member of McGill Robotics.",
-            image: "/robohacks23.png",
-            tags: ["Leadership", "Event Planning", "Organization", "Public Speaking"],
-            link: "https://mcgillrobotics.com/2023-2024-team",
-        },
-        {
-            title: "Square Maze Generator",
-            description: "Generate a Random Square Maze and build it in Unity 3D.",
-            image: "/Maze Gen.png",
-            tags: ["Unity", "C#", "3D",  "Algorithm Design", "Search Algorithms"],
-            link: "https://github.com/darcyMaz/Maze-Generator"
-        },
-        {
             title: "This website!",
             description: "I made this website following a tutorial by PedroTech on YouTube. However, I changed a handful of features to better suit my needs.",
             image: "/site github.png",
@@ -39,11 +32,11 @@ export const Projects = () => {
             link: "https://github.com/darcyMaz/portfolio_site_0.2"
         },
         {
-            title: "YTtoPSP",
-            description: "Python script that takes as input YouTube playlists and outputs music files that are compatible with any PSP (mine pictured).",
-            image: "/psp.jpg",
-            tags: ["Python", "Scripting"],
-            link: "https://github.com/darcyMaz/YTtoPSP",
+            title: "RoboHacks 2023",
+            description: "Organized a robotics hackathon with over 150 participants as a member of McGill Robotics.",
+            image: "/robohacks23.png",
+            tags: ["Leadership", "Event Planning", "Organization", "Public Speaking"],
+            link: "https://mcgillrobotics.com/2023-2024-team",
         },
         {
             title: "Farming",
