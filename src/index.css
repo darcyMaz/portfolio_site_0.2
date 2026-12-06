@@ -26,9 +26,7 @@
   --breakpoint-txbp1: 70.5rem;
   --breakpoint-txbp2: 58.75rem;
 
-  --breakpoint-fxl: 88rem;
-  --breakpoint-sxl: 91rem;
-  --breakpoint-3xl: 110rem;
+
 
   --breakpoint-sm1: 690px;
   --breakpoint-sm2: 720px;
@@ -37,6 +35,13 @@
   --breakpoint-md1: 49.375rem;
   --breakpoint-md2: 52.5rem;
   --breakpoint-md3: 60rem;
+
+  --breakpoint-lg1: 66.125rem;
+
+  --breakpoint-xl1: 88rem;
+  --breakpoint-xl2: 91rem;
+
+  --breakpoint-3xl: 110rem;
 }
 
 @layer base {
